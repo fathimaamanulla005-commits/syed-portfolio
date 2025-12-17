@@ -1,0 +1,254 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #0d0d0d;
+    color: white;
+    scroll-behavior: smooth;
+}
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(15px);
+    padding: 12px 40px;
+    z-index: 1000;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: #00eaff;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.nav-links a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    transition: .3s;
+}
+.nav-links a:hover{
+    color: #00eaff;
+}
+/* Home Section */
+/* ===== HOME SECTION (Screenshot Style) ===== */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 8%;
+    background:#111;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Red diagonal shape */
+.hero::after{
+    content:"";
+    position:absolute;
+    right:-150px;
+    top:-50px;
+    width:500px;
+    height:500px;
+    background:#e53935;
+    clip-path: polygon(40% 0, 100% 0, 100% 100%, 0 60%);
+    z-index:0;
+}
+
+/* Left content */
+.hero-content{
+    max-width:50%;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero-content span{
+    color:#ffffff;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:25px;
+    color:#ddd;
+}
+
+.btn{
+    padding:14px 30px;
+    background:#00eaff;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+.btn:hover {
+   background: #ff607a;
+}
+.section{
+    padding: 80px 10%;
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.about-container{
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+.about-text{
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: center;
+    margin-top: 20px;
+}
+.about-container img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #00eaff;
+}
+#skills{
+    background:black;
+    color:white;
+}
+.skill-boxes{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+}
+.skill-card{
+    flex:0 0 120px;
+    text-align:center;
+}
+.skill-card img{
+    width:60px;
+    margin-bottom:10px;
+}
+.skill-card p{
+    font-weight:600;
+    margin-top:5px;}
+.edu-box, .exp-box{
+    max-width: 800px;
+    margin: auto;
+}
+.edu-item, .exp-item{
+    background: rgba(255,255,255,0.07);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+.cert-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+.cert-card{
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 30px;
+}
+.project-card{
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.08);
+    transition: .3s;
+}
+.project-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.project-card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00eaff;
+}
+.service-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.service-card{
+    padding: 25px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    text-align: center;
+}
+.contact-info a{
+    color:#00eaff;
+    text-decoration:none;
+}
+.contact-info a:hover{
+    text-decoration:underline;
+}
+footer{
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+.resume-btn{
+    padding:15px 30px;
+    background:#00eaff;
+    color:#000;
+    border-radius:10px;
+    font-size:18px;
+    text-decoration:none;
+    transition:0.3s;
+}
+.resume-btn:hover{
+    background:#ffffff;
+    color:#000;
+}
+
+/* Edit Button (Bottom Right) */
+#edit-btn, #save-btn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 14px 20px;
+    font-size: 18px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    z-index: 2000;
+}
+#edit-btn{
+    background:#00eaff;
+    color:#000;
+}
+#save-btn{
+    background:#00ff55;
+    color:#000;
+    display:none;
+}
